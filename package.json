@@ -1,0 +1,29 @@
+{
+  "name": "wall-screen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn a spare tablet into an always-on calendar you can talk to.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/e2e.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "miniflare": "^4.20260730.0",
+    "playwright": "^1.66.1",
+    "wrangler": "^4.177.0"
+  },
+  "overrides": {
+    "miniflare@^4.20260730.0": {
+      "ws": "8.23.4",
+      "undici": "7.30.5",
+      "sharp": "0.35.6"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

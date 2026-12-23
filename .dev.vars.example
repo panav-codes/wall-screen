@@ -1,0 +1,6 @@
+# For `npm run dev` on your own computer. Copy to .dev.vars, which git ignores. Never commit the real one.
+OWNER_EMAIL=you@example.com
+SESSION_KEY=at-least-32-random-characters-go-here
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+CLAUDE_KEY=

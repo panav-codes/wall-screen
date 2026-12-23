@@ -1,0 +1,10 @@
+{
+  "name": "Wall screen",
+  "short_name": "Wall screen",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#0c0b0d",
+  "theme_color": "#0c0b0d",
+  "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png" }]
+}
